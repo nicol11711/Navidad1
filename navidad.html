@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#07142d" />
+    <title>Christmas Village · The Night of a Thousand Lights</title>
+    <link rel="stylesheet" href="css/navidad.css" />
+    <script defer src="src/inicio.js" data-entry="dist/village.js"></script>
+  </head>
+
+  <body>
+    <!-- La canción solo se inicia tras una interacción voluntaria. -->
+    <audio id="carol" preload="none" loop src="audio/navidad.mp3"></audio>
+    <!-- Escenario y controles globales -->
+    <canvas id="world" aria-label="Pueblo navideño tridimensional"></canvas>
+    <div id="loading" role="status">✦　Preparando el pueblo…</div>
+    <header>
+      <span>✧　 NAVIDAD</span>
+      <div>
+        <button id="sound" aria-pressed="false">♫ Sonido</button>
+        <button
+          id="full"
+          aria-label="Pantalla completa"
+          title="Pantalla completa"
+          hidden
+        >
+          ⛶
+        </button>
+        <button id="settings" aria-label="Ajustes" aria-haspopup="dialog">
+          ⚙
+        </button>
+      </div>
+    </header>
+    <dialog id="options" aria-labelledby="settingsTitle">
+      <h2 id="settingsTitle">Ajustes</h2>
+      <button id="quality" aria-label="Cambiar calidad gráfica">Calidad</button>
+      <button id="replay">Reiniciar experiencia</button>
+      <p>
+        Arrastra para girar. Usa dos dedos o la rueda para acercarte. Toca el
+        aro dorado para interactuar.
+      </p>
+      <form method="dialog"><button>Continuar</button></form>
+    </dialog>
+    <!-- Presentación, progreso y exploración -->
+    <main id="intro">
+      <div class="rule">✦</div>
+      <small>THE NIGHT OF A THOUSAND LIGHTS</small>
+      <h1>Christmas Village</h1>
+      <em>Somewhere, Christmas magic is waiting for you.</em>
+    </main>
+    <section id="status" hidden></section>
+    <aside id="controls" hidden aria-label="Cámara">
+      <button id="closer" aria-label="Acercar">+</button>
+      <button id="farther" aria-label="Alejar">−</button>
+      <button id="reset" aria-label="Centrar cámara">◎</button>
+    </aside>
+    <!-- Carta del buzón mágico -->
+    <dialog id="letter" aria-labelledby="saludo">
+      <h2 id="saludo">Una carta para ti</h2>
+      <p>
+        Hoy me acordé de ti y quise hacerte llegar un abrazo de Navidad. A veces
+        dejamos para después las palabras más sencillas, así que aprovecho para
+        decirte algo que me alegra mucho: ¡qué suerte tenerte en mi vida!
+      </p>
+      <p>
+        Deseo que en tu mesa no falten las risas, que alguna canción te traiga
+        un recuerdo bonito y que sientas cerca a quienes quieres, aunque haya
+        kilómetros de por medio.
+      </p>
+      <p>
+        Para el año que viene, te deseo salud, tiempo para lo que te hace feliz
+        y muchas buenas noticias de esas que dan ganas de contar enseguida.
+      </p>
+      <p>Con mucho cariño,<br />¡te deseo una feliz Navidad!</p>
+      <form method="dialog"><button>Volver al pueblo</button></form>
+    </dialog>
+    <div id="panel" aria-live="polite"></div>
+    <nav hidden aria-label="Destinos"></nav>
+    <noscript>Activa JavaScript para explorar el pueblo.</noscript>
+  </body>
+</html>

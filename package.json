@@ -1,0 +1,16 @@
+{
+  "name": "christmas-village",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open /navidad.html",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "three": "0.160.0",
+    "gsap": "^3.13.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}
