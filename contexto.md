@@ -19,6 +19,10 @@ Tipografías objetivo Cinzel o Playfair Display e Inter o Montserrat.
 
 ## Ejecución y estructura
 
+GitHub Pages publica la raíz de main en https://nicol11711.github.io/Navidad1/
+El archivo index.html redirige a https://nicol11711.github.io/Navidad1/navidad.html
+Tras modificar los módulos, ejecutar npm run build y subir también dist/ a main.
+
 Abrir navidad.html en un navegador con WebGL. No requiere servidor ni internet.
 Three.js r160 se distribuye localmente con three.LICENSE.txt.
 navidad.html contiene el lienzo y los controles. css/navidad.css adapta la interfaz.
